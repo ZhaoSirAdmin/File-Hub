@@ -1,0 +1,89 @@
+/* 传输助手 · 颜色与尺寸（全项目唯一色值来源）
+   确认过的界面参数（2026-11-13）：
+   - 深色（深空蓝紫基准套）
+   - 左侧栏 176px + 内容区，无边框自绘 40px 标题栏
+   - 卡片 12 / 容器 10 / 控件 8 / 小元素 6 / 胶囊 9999 / 窗口 13
+   - 整体缩一档：逻辑宽 2000 以下默认紧凑档（12px 正文 / 28px 控件）
+   - 主按钮实心、次按钮描边
+*/
+:root {
+  --bg: #0d0e14;
+  --panel: #161824;
+  --card: #20232f;
+  --card-hi: #282b3b;
+  --field: #1a1c28;
+  --border: #32364a;
+  --border-hi: #454a63;
+
+  --text: #f3f3f7;
+  --text-sub: #a5a8bb;
+  --text-dim: #71758a;
+
+  --accent: #6f6cf0;
+  --info: #0a84ff;
+  --ok: #30d158;
+  --warn: #ff9f0a;
+  --danger: #ff453a;
+  --pink: #ff375f;
+  --teal: #40c8e0;
+  --purple: #bf5af2;
+
+  --accent-soft: rgba(111, 108, 240, 0.16);
+  --info-soft: rgba(10, 132, 255, 0.14);
+  --ok-soft: rgba(48, 209, 88, 0.14);
+  --warn-soft: rgba(255, 159, 10, 0.14);
+  --danger-soft: rgba(255, 69, 58, 0.14);
+  --overlay: rgba(6, 7, 12, 0.62);
+  --shadow: rgba(0, 0, 0, 0.5);
+  --text-on-accent: #ffffff;
+  --qr-bg: #ffffff;
+  --scroll-thumb: #32364a;
+
+  --window-layer: #0d0e14;
+  --window-border: #32364a;
+
+  --radius-window: 13px;
+  --radius-card: 12px;
+  --radius-panel: 10px;
+  --radius-ctl: 8px;
+  --radius-sm: 6px;
+  --radius-pill: 9999px;
+
+  --font: "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", "Source Han Sans SC", system-ui, sans-serif;
+  --font-mono: "Cascadia Mono", Consolas, "Courier New", monospace;
+
+  /* 标准档兜底，脚本会按屏幕宽度改写 data-density */
+  --fs: 13px;
+  --fs-sm: 12px;
+  --lh: 1.6;
+  --ctl-h: 32px;
+  --side-w: 200px;
+  --pad: 16px;
+}
+
+html[data-density='compact'] {
+  --fs: 12px;
+  --fs-sm: 11px;
+  --lh: 1.5;
+  --ctl-h: 28px;
+  --side-w: 176px;
+  --pad: 12px;
+}
+
+html[data-density='normal'] {
+  --fs: 13px;
+  --fs-sm: 12px;
+  --lh: 1.6;
+  --ctl-h: 32px;
+  --side-w: 200px;
+  --pad: 16px;
+}
+
+html[data-density='wide'] {
+  --fs: 14px;
+  --fs-sm: 12px;
+  --lh: 1.65;
+  --ctl-h: 36px;
+  --side-w: 220px;
+  --pad: 20px;
+}
